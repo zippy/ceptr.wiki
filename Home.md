@@ -14,7 +14,7 @@
 * Has addresses organized around agency and accountability. 
 * blah blah blah (List of other features to come, but we'd like to build them before we claim their existence.)
 
-**Origins:** Ceptr evolved from the intention of the MetaCurrency Project to built decentralized currencies for the next economy. It turned out, we needed more fundamental decentralization of our computing architectures to meet our requirements for eliminating the ability to abuse power. See [MetaCurrency Strategy & Vision](http://prezi.com/vcfwa-8ocg7m/metacurrency-strategy-vision/).  We have built a number of previous iterations of tools evolving towards this end (openmoney, [flowplace](http://github.com/zippy/flowplace), commons room, [anansi](http://github.com/zippy/anansi), etc.).
+**Origins:** Ceptr evolved from the intention of the MetaCurrency Project to built decentralized currencies for the next economy. It turned out, we needed more fundamental decentralization of our computing architectures to meet our requirements for eliminating the ability to abuse power. See [MetaCurrency Strategy & Vision](http://prezi.com/vcfwa-8ocg7m/metacurrency-strategy-vision/).  We have built a number of previous iterations of tools evolving towards this end ([openmoney](https://github.com/openmoney), [flowplace](https://github.com/zippy/flowplace), commons room, [anansi](https://github.com/zippy/anansi), etc.).
 
 **Current Status:** Ceptr is under active development and currently provides mostly low-level functionality for our distributed receptors. As of yet, there is almost no User Interface for end users. It is primarily a tool for developers. We have a number of additional platforms we intend to build on it which do have interfaces for end users. 
 
