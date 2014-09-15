@@ -13,7 +13,6 @@
 * Semtrex for tree serialization
 * Semtrex for semtrex serialization (a text based semtrex format) both hashcode/label table based
 * Distributed Data Engine
-* Whoops... have to find our current list...
 
 ## Planned for the Future:
 * Oy.... too much to explain right now.  Why was I making this page again?
