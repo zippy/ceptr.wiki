@@ -8,6 +8,7 @@
 
 ## On Deck Next: (in likely sequence)
 * Receptor instance synchronization + Byzantine fault tolerance
+* CeptrNet local area routing
 * Scape framework
 
 ## Planned for the Future:
