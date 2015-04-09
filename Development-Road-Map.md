@@ -3,7 +3,7 @@
   * instruction set
   * Flux and inter-receptor signal processing
 * Distributed Data Engine
-  * serialization/deserialization of tree
+  * serialization/deserialization of receptors and receptor packages
   * spinning receptors and the VM host
 
 ## On Deck Next: (in likely sequence)
@@ -18,6 +18,7 @@
 
 ## Completed:
 * Semantic Trees as a fundamental storage medium (http://ceptr.org/2015/04/06/semantic-trees/)
+* Matrix representation of trees for serialization and deserialization
 * Semantic Symbol Table / Label Table
 * Semtrex--SEMantic Tree Regular EXpressions (http://www.codeproject.com/Articles/894188/Introducing-Semtrex)
 * Basic Receptor skeleton (defined, declare, instantiate, code)
