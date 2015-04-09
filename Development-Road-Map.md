@@ -1,4 +1,6 @@
 ## Currently Under Development:
+* Definitions/Structure
+  * Protocols
 * Virtual Machine Host
   * instruction set
   * Flux and inter-receptor signal processing
