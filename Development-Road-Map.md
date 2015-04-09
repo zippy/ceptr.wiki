@@ -1,18 +1,22 @@
-## Completed: (in current compatible iteration)
-* Semantic Trees as a fundamental storage medium
-* Semantic Symbol Table / Label Table
-* Semtrex (SEMantic Tree Regular EXpressions)
-* Basic Receptor skeleton (defined, declare, instantiate, code)
-
 ## Currently Under Development:
-* Ceptr programming lanugage (process VM)
-* Flux and inter-receptor signal processing
+* Virtual Machine Host
+  * instruction set
+  * Flux and inter-receptor signal processing
+* Distributed Data Engine
+  * serialization/deserialization of tree
+  * spinning receptors and the VM host
 
 ## On Deck Next: (in likely sequence)
+* Receptor instance synchronization + Byzantine fault tolerance
 * Scape framework
-* Semtrex for tree serialization
-* Semtrex for semtrex serialization (a text based semtrex format) both hashcode/label table based
-* Distributed Data Engine
 
 ## Planned for the Future:
 * Oy.... too much to explain right now.  Why was I making this page again?
+
+---
+
+## Completed:
+* Semantic Trees as a fundamental storage medium (http://ceptr.org/2015/04/06/semantic-trees/)
+* Semantic Symbol Table / Label Table
+* Semtrex--SEMantic Tree Regular EXpressions (http://www.codeproject.com/Articles/894188/Introducing-Semtrex)
+* Basic Receptor skeleton (defined, declare, instantiate, code)
