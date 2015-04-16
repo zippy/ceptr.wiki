@@ -6,7 +6,7 @@
   * Flux and inter-receptor signal processing
 * Distributed Data Engine
   * serialization/deserialization of receptors and receptor packages
-  * spinning receptors and the VM host
+  * spinning up receptors and the VM host
 
 ## On Deck Next: (in likely sequence)
 * Receptor instance synchronization + Byzantine fault tolerance
