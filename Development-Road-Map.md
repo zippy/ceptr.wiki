@@ -3,6 +3,8 @@
   * Protocols
 * Virtual Machine Host
   * instruction set
+  * error handling
+  * process management
   * Flux and inter-receptor signal processing
 * Distributed Data Engine
   * serialization/deserialization of receptors and receptor packages
