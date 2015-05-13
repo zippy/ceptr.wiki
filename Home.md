@@ -20,4 +20,4 @@
 
 [Development Road Map](Development Road Map)
 
-[Unintelligible Notes from Our Work Sessions](http://ceptr.wagn.org/Our_Core_Dumps)
+[Raw Notes from Our Work Sessions](http://ceptr.wagn.org/Our_Core_Dumps)
