@@ -1,5 +1,5 @@
 ## Currently Under Development:
-* Definitions/Structure
+* Definitions & Structures
   * Protocols
 * Virtual Machine Host
   * instruction set
@@ -12,7 +12,7 @@
 
 ## On Deck Next: (in likely sequence)
 * Receptor instance synchronization + Byzantine fault tolerance
-* CeptrNet local area routing
+* CeptrNet network routing
 * Scape framework
 
 ## Planned for the Future:
