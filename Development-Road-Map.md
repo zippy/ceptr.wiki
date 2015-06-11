@@ -6,6 +6,7 @@
   * error handling
   * process management
   * Flux and inter-receptor signal processing
+  * Edge receptors for std in/out
 * Distributed Data Engine
   * serialization/deserialization of receptors and receptor packages
   * spinning up receptors and the VM host
