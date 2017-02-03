@@ -18,6 +18,7 @@
 
 ## Planned for the Future:
 * Oy.... too much to explain right now.  Why was I making this page again?
+* Understood, but please put some stuff here so it can be visible outside your head.
 
 ---
 
@@ -27,3 +28,5 @@
 * Semantic Symbol Table / Label Table
 * Semtrex--SEMantic Tree Regular EXpressions (http://www.codeproject.com/Articles/894188/Introducing-Semtrex)
 * Basic Receptor skeleton (defined, declare, instantiate, code)
+
+All of these need to be documented and standardized. If you don't have docs yet, please put in pointers to the current implementations of each major architectural component. Pictures are worth thousands of words.
